@@ -14,6 +14,7 @@ the solution page are read from that file.
 | 06 Information vs deferral | `solutions/06-information-vs-deferral/verification/run.py`, rule 0.876768, zero guarantee violations |
 | 07 SAT door | `solutions/07-sat-door/verification/run.py` → `results.csv`, median/lognormal 0.775–1.075 |
 | 08 Formal foundations | `lake build` in `solutions/08-formal-foundations/verification/`, no `sorry` |
+| 09 Rejected key archive | `solutions/09-rejected-key-archive/verification/run.py` → `results.csv`, A recognised 948/1000, δ = 0.0320 |
 
 Python 3.12, standard library only except where a script's header states
 otherwise. Scripts write only inside their own folder and carry no device

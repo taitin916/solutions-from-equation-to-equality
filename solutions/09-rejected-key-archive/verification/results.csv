@@ -1,0 +1,16 @@
+arm,group,n,recognised_as_a,rate,floating_only_archive_accepted,recognition_archive_accepted
+key,attacker_a_remaining,1000,948,0.948,,
+key,attacker_b,1000,1,0.001,,
+key,attacker_c,1000,19,0.019,,
+key,legit_no_habit,1000,56,0.056,,
+key,attacker_a_envelope_renewed,1000,942,0.942,,
+key,attacker_a_pattern_renewed,1000,189,0.189,,
+control,shuffled_archive_on_a,1000,142,0.142,,
+control,envelope_only_on_a,1000,371,0.371,,
+archive_size,rejected_kept_10,1000,905,0.905,,
+archive_size,rejected_kept_50,1000,938,0.938,,
+archive_size,rejected_kept_200,1000,953,0.953,,
+ship,floating_valid,500,,,500,500
+ship,submarine_valid,500,,,0,500
+ship,floating_defective,500,,,0,0
+ship,submarine_defective,500,,,0,0

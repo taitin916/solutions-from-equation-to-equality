@@ -2,7 +2,7 @@
 
 **Ali Sheikh — co-authored Humanity**
 
-Eight solutions, each stated with its exact scope, the bridge that carries
+Nine solutions, each stated with its exact scope, the bridge that carries
 it to a structure with tools, and a number a stranger can check. They were
 reached with one instrument, the deficiency equation:
 
@@ -25,6 +25,7 @@ and these solutions state where it went.
 | 06 | [Information if cheap, deferral if dear — with capacity](solutions/06-information-vs-deferral/SOLUTION-EN.md) |
 | 07 | [The door of planted SAT and its median](solutions/07-sat-door/SOLUTION-EN.md) |
 | 08 | [Formal foundations in Lean 4](solutions/08-formal-foundations/SOLUTION-EN.md) |
+| 09 | [The rejected key remembers its maker](solutions/09-rejected-key-archive/SOLUTION-EN.md) |
 
 Every number here reruns; `VERIFICATION.md` lists each solution's check.
 Each solution stands inside its declared scope, and the scope is part of

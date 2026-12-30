@@ -1,0 +1,93 @@
+{
+  "counts": {
+    "attacker_a_remaining": {
+      "recognised": 948,
+      "n": 1000,
+      "rate": 0.948
+    },
+    "attacker_b": {
+      "recognised": 1,
+      "n": 1000,
+      "rate": 0.001
+    },
+    "attacker_c": {
+      "recognised": 19,
+      "n": 1000,
+      "rate": 0.019
+    },
+    "legit_no_habit": {
+      "recognised": 56,
+      "n": 1000,
+      "rate": 0.056
+    },
+    "attacker_a_envelope_renewed": {
+      "recognised": 942,
+      "n": 1000,
+      "rate": 0.942
+    },
+    "attacker_a_pattern_renewed": {
+      "recognised": 189,
+      "n": 1000,
+      "rate": 0.189
+    },
+    "control_shuffled_archive": {
+      "recognised": 142,
+      "n": 1000,
+      "rate": 0.142
+    },
+    "control_envelope_only": {
+      "recognised": 371,
+      "n": 1000,
+      "rate": 0.371
+    },
+    "archive_size_10": {
+      "recognised": 905,
+      "n": 1000,
+      "rate": 0.905
+    },
+    "archive_size_50": {
+      "recognised": 938,
+      "n": 1000,
+      "rate": 0.938
+    },
+    "archive_size_200": {
+      "recognised": 953,
+      "n": 1000,
+      "rate": 0.953
+    }
+  },
+  "headline_errors": 128,
+  "headline_total": 4000,
+  "delta": 0.032,
+  "censored_fraction": 0.0,
+  "ship": [
+    {
+      "arm": "ship",
+      "group": "floating_valid",
+      "n": 500,
+      "floating_only_archive_accepted": 500,
+      "recognition_archive_accepted": 500
+    },
+    {
+      "arm": "ship",
+      "group": "submarine_valid",
+      "n": 500,
+      "floating_only_archive_accepted": 0,
+      "recognition_archive_accepted": 500
+    },
+    {
+      "arm": "ship",
+      "group": "floating_defective",
+      "n": 500,
+      "floating_only_archive_accepted": 0,
+      "recognition_archive_accepted": 0
+    },
+    {
+      "arm": "ship",
+      "group": "submarine_defective",
+      "n": 500,
+      "floating_only_archive_accepted": 0,
+      "recognition_archive_accepted": 0
+    }
+  ]
+}
