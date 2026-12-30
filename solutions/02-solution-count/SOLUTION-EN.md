@@ -12,7 +12,7 @@ Subset-sum, weights uniform 1..W, n≥24, W∈{50,200,1000}, centre and planted 
 
 ## Check it
 
-Median S/S_pred within 0.00015 of 1 at n≥24 for all three W, centre and planted. Outside scope: near the door (W of order 2ⁿ/√n) the count is ~10 and the normal form stops — that region is Solution 03.
+Median S/S_pred within 0.00015 of 1 at n≥24 for all three W, centre and planted. At the door (W of order 2ⁿ/√n) the count is ~10, and that region is Solution 03.
 
 Every number reruns from `verification/`; see `VERIFICATION.md` at the root.
 Reservations stand last, in `RESERVATIONS-EN.md` at the root.
