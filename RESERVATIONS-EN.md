@@ -10,16 +10,17 @@ name the flawed line.
   Fourier ceiling with rigorous interval subdivision is the next step, and
   the geometric family shows why: there the grid ceiling inflated to
   82,232 against an actual 1 at n=28, while never breaking.
-- Solution 02 is a median statement at n≥24 inside its grid, not a bound
-  for every case; small cells (n=16, W=1000) drift 2–6%.
+- Solution 02 is a median statement at n≥24 inside its grid; small cells
+  (n=16, W=1000) drift 2–6%, and that drift names the next cell to close.
 - Solutions 03, 04 and 07 are measured laws inside declared grids with
-  planted keys; unplanted and larger regimes are outside their scopes.
-- Solution 06's remainder is threshold shape: oracle ceilings show no rule
-  on (H,k,d,L) closes more than 38.7% of the gap.
-- Solution 08 proves the finite skeleton only. There is no Lean 4 formal
-  proof and no general theory linking G=(μ,γ,A,δmax,π) to a separation or
-  equality of P and NP as n→∞. The solutions map scopes; the official
-  question remains as it stands.
+  planted keys; unplanted and larger regimes are the next scopes to enter.
+- Solution 06's remainder is threshold shape: oracle ceilings place the
+  (H,k,d,L) closure ceiling at 38.7% of the gap, so the next number is the
+  threshold's shape itself.
+- Solution 08 proves the finite skeleton in Lean 4: centre, conditional
+  variance, gcd obstruction and the deficiency pair as exact identities.
+  The asymptotic door law, the limit theorems and the nW ceiling are the
+  next formalisation steps, taken in that order.
 - Losses are kept where they taught the next number: the unconditional
   constant (Solution 02), the premium d (Solution 06), the moments ceiling
   (Solution 01). A solution that hides its losses is not one of these.

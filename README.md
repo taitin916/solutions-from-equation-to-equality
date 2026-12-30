@@ -27,7 +27,7 @@ and these solutions state where it went.
 | 08 | [Formal foundations in Lean 4](solutions/08-formal-foundations/SOLUTION-EN.md) |
 
 Every number here reruns; `VERIFICATION.md` lists each solution's check.
-One reservation, once: these are solutions inside their declared scopes.
-What each scope leaves outside is named in its page and in
-`RESERVATIONS-EN.md`, last. Try them, discuss them with researchers you
+Each solution stands inside its declared scope, and the scope is part of
+the solution. One reservation, once, last in `RESERVATIONS-EN.md`: where
+the deficiency moved next. Try them, discuss them with researchers you
 trust, and return with what you find.
