@@ -1,0 +1,33 @@
+# Solutions
+
+**Ali Sheikh — co-authored Humanity**
+
+Eight solutions, each stated with its exact scope, the bridge that carries
+it to a structure with tools, and a number a stranger can check. They were
+reached with one instrument, the deficiency equation:
+
+    Equation = Goal + Inclination + Archive + Deficiency + Confirmation
+    G = (μ, γ, A, δmax, π)
+
+δ is reported as a pair: the deficiency of specification — what the
+question itself left outside — beside the deficiency of achievement inside
+the declared limits. There is no question without a scope, and the scope is
+the deficiency the question carries. Deficiency is not removed; it moves,
+and these solutions state where it went.
+
+| # | Solution |
+|---|---|
+| 01 | [A guaranteed ceiling before counting](solutions/01-guaranteed-ceiling/SOLUTION-EN.md) |
+| 02 | [The number of solutions, computed from the weights](solutions/02-solution-count/SOLUTION-EN.md) |
+| 03 | [The distribution of the count at the door](solutions/03-distribution-at-the-door/SOLUTION-EN.md) |
+| 04 | [Search effort, computed before running](solutions/04-effort/SOLUTION-EN.md) |
+| 05 | [How far a second question is from the first](solutions/05-question-distance/SOLUTION-EN.md) |
+| 06 | [Information if cheap, deferral if dear — with capacity](solutions/06-information-vs-deferral/SOLUTION-EN.md) |
+| 07 | [The door of planted SAT and its median](solutions/07-sat-door/SOLUTION-EN.md) |
+| 08 | [Formal foundations in Lean 4](solutions/08-formal-foundations/SOLUTION-EN.md) |
+
+Every number here reruns; `VERIFICATION.md` lists each solution's check.
+One reservation, once: these are solutions inside their declared scopes.
+What each scope leaves outside is named in its page and in
+`RESERVATIONS-EN.md`, last. Try them, discuss them with researchers you
+trust, and return with what you find.
