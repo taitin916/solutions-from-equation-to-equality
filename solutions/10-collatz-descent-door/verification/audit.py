@@ -101,7 +101,7 @@ def main():
           and results["sigma_range"]["argmax_stopping_time"] == 63_728_127
           and results["sigma_range"]["cross_validation"]["naive_sample_mismatches"] == 0)
     check("results descent range headline",
-          results["descent_range"]["n_max"] == 850_000_000_000
+          results["descent_range"]["n_max"] == 2_000_000_000_000
           and results["descent_range"]["top_segment"]["max_steps_to_descend"] == 892
           and results["descent_range"]["top_segment"]["argmax_steps_to_descend"] == 12_235_060_455
           and results["descent_range"]["top_segment"]["int128_fallbacks"] == 163)
@@ -213,12 +213,23 @@ def main():
             a = (y & -y).bit_length() - 1
             S += a; steps += 1; peak = max(peak, y); x = y >> a
         return steps, S, peak
-    _steps, _S, _peak = _orbit(14500812391)
-    check("record holder 345 odd steps, S=547",
-          _steps == 345 and _S == 547 and _peak == 1037298361093936)
-    _steps2, _S2, _peak2 = _orbit(589213397487)
-    check("runner-up 344 odd steps, S=548",
-          _steps2 == 344 and _S2 == 548)
+    _steps, _S, _peak = _orbit(898696369947)
+    check("record holder 347 odd steps, S=551",
+          _steps == 347 and _S == 551 and _peak == 791612079014220715456)
+    _steps2, _S2, _peak2 = _orbit(14500812391)
+    check("previous holder 345 odd steps, S=547",
+          _steps2 == 345 and _S2 == 547)
+
+    def _path(n):
+        x, out = n, [n]
+        while x != 1:
+            x = x // 2 if x % 2 == 0 else 3 * x + 1
+            out.append(x)
+        return out
+    _pa, _pb = _path(12235060455), _path(14500812391)
+    check("shared orbit merge 61939993558 at steps 8/16, sigma 1184/1192",
+          _pa[8] == 61939993558 and _pb[16] == 61939993558
+          and len(_pa) - 1 == 1184 and len(_pb) - 1 == 1192)
 
     manifest = read("MANIFEST.txt").strip().splitlines()
     listed = {}

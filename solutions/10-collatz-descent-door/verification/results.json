@@ -17,7 +17,7 @@
     }
   },
   "descent_range": {
-    "n_max": 850000000000,
+    "n_max": 2000000000000,
     "all_reach_1_by_descent_induction": true,
     "top_segment": {
       "lo": 10000000000,
@@ -53,6 +53,13 @@
       "certified_by_class_fraction": 0.97404,
       "individually_simulated": 9086106199,
       "sieve_validated_random_starts": 20000
+    },
+    "segment_850b_2t_sieve": {
+      "lo": 850000000000,
+      "hi": 2000000000000,
+      "individually_simulated": 14927174750,
+      "max_odd_steps_to_descend": 347,
+      "arg": 898696369947
     }
   },
   "descent_density": [
@@ -138,7 +145,7 @@
     "nontrivial_cycles_found": []
   },
   "cycle_scan": {
-    "descent_n": 850000000000,
+    "descent_n": 2000000000000,
     "excluded_up_to_m": 10781273,
     "first_m_not_excluded": 10781274,
     "S_at_first_not_excluded": 17087915,
@@ -193,7 +200,9 @@
       "verification_floor": "2^71 (Barina 2025)",
       "crude_window_min_m": 72057431991,
       "hercher_refined_min_m": 137528045312
-    }
+    },
+    "survivors_m_le_50000000_at_8_5e11": 486,
+    "survivors_m_le_50000000_at_2e12": 247
   },
   "deliberate_errors": [
     {
@@ -246,16 +255,15 @@
     "individual_orbit": {
       "p1_lower_bound": 0.4150374992788438,
       "record_holder": {
-        "n": 14500812391,
-        "odd_steps_to_descend": 345,
-        "S_at_descent": 547,
-        "mean_valuation": 1.5855072463768116,
-        "distance_to_threshold": 0.0005447456556554,
-        "raw_steps_to_descend": 892,
-        "peak": 1037298361093936,
-        "a1_fraction": 0.6376811594202899,
-        "max_run_of_ones": 10,
-        "range_checked_le": 850000000000
+        "n": 898696369947,
+        "odd_steps_to_descend": 347,
+        "S_at_descent": 551,
+        "mean_valuation": 1.5878962536023056,
+        "raw_steps_to_descend": 898,
+        "peak": 791612079014220715456,
+        "a1_fraction": 0.622478386167147,
+        "max_run_of_ones": 12,
+        "range_checked_le": 2000000000000
       },
       "runner_up_top_segment": {
         "n": 589213397487,
@@ -263,7 +271,28 @@
         "S_at_descent": 548,
         "mean_valuation": 1.5930232558139534,
         "peak": 1135640496432700672
-      }
+      },
+      "shared_orbit_merge": {
+        "travellers": [
+          12235060455,
+          14500812391
+        ],
+        "merge_value": 61939993558,
+        "raw_steps_to_merge": [
+          8,
+          16
+        ],
+        "first_descent_raw_step_both": 892,
+        "sigma": [
+          1184,
+          1192
+        ],
+        "steps_after_merge_to_first_descent": [
+          884,
+          876
+        ]
+      },
+      "principle": "Motion from the state; verdict from the archive."
     }
   }
 }

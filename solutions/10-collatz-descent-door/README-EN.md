@@ -1,6 +1,6 @@
 # Collatz: The Descent Door — cycle-certificate attack package guide
 
-Version 8.0, solution mode, publication-ready: the descent door, both certificates attacked.
+Version 9.2, solution mode, cases 2 and 3 continued: floor to 2×10¹², new record holder.
 
 ## What is inside
 
@@ -20,11 +20,11 @@ Version 8.0, solution mode, publication-ready: the descent door, both certificat
 
 ## Headline numbers (cycle attack)
 
-- Every *n* ≤ 850,000,000,000 reaches 1 by certified descent (sieve + 9,086,106,199 individual simulations in the top segment).
+- Every *n* ≤ 2,000,000,000,000 reaches 1 by certified descent (sieve + 24,013,280,949 individual simulations in the top segments).
 - No nontrivial cycle with *m* ≤ 10,781,273 odd steps (gate moved 56× from 190,536).
 - First surviving candidate *m* = 190,537, *S* = 301,994, *δ* = 9.3065×10⁻⁸, harmonic price tag *H* ≈ 9.846×10¹¹.
 - Candidate field thinned 101 → 84 → 13 → 10 → 0 at *m* ≤ 10,000,000; first candidate *m* = 10,781,274, price *H* ≈ 2.944×10¹⁴.
-- Divergent certificate priced: 0.0549795 nats/step, dimension ≤ 0.9499555, moment contraction 0.9465046/step. Individual orbit: record holder *n* = 14,500,812,391 avoids descent 345 odd steps at mean valuation 1.585507, within 0.000544 of the threshold, then descends.
+- Divergent certificate priced: 0.0549795 nats/step, dimension ≤ 0.9499555, moment contraction 0.9465046/step. Individual orbit: record holder *n* = 898,696,369,947 avoids descent 347 odd steps at mean valuation 1.587896, then descends. Cycle field *m* ≤ 50,000,000 thinned 486 → 247.
 - Harmonic lemma: *H* ≥ 6·xmin/5 always. Literature floor 2⁷¹ (Barina 2025) + Hercher refinement ⇒ *m* ≥ 137,528,045,312 — external input, labelled.
 
 ## Run the witnesses
