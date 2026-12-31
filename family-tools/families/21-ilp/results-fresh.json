@@ -1,0 +1,33 @@
+{
+  "seed_base": 92000000,
+  "fresh": true,
+  "scipy": true,
+  "total_checks": 660,
+  "mismatches": 0,
+  "delta": 0.0,
+  "censored_fraction": 0.0,
+  "seconds": 73.08,
+  "cells": [
+    {
+      "cell": 2,
+      "name": "binary ILP vs brute force",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 8,
+      "name": "knapsack DP / meet-in-the-middle",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": "routes {'knapsack-dp': 150, 'knapsack-mitm': 70}"
+    },
+    {
+      "cell": 12,
+      "name": "pool / counting optima",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    }
+  ]
+}

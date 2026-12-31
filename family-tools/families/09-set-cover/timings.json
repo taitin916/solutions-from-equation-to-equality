@@ -1,0 +1,7 @@
+{
+  "engine_n40_max_s": 0.2,
+  "engine_n40_median_s": 0.047,
+  "greedy_n5000_s": 0.478,
+  "interval_n2000_s": 0.716,
+  "laminar_n2000_s": 0.619
+}

@@ -1,0 +1,227 @@
+{
+  "cells": {
+    "bin_covering": {
+      "match": 200,
+      "trials": 200
+    },
+    "cardinality": {
+      "match": 200,
+      "trials": 200
+    },
+    "certificate_control": {
+      "dropped_caught": 200,
+      "inflated_lb_caught": 200,
+      "overfull_caught": 200,
+      "oversize_infeasible": 200,
+      "trials": 200,
+      "valid_accepted": 200
+    },
+    "configuration_dp": {
+      "match": 200,
+      "trials": 200
+    },
+    "conflicts": {
+      "match": 200,
+      "trials": 200
+    },
+    "decision_K": {
+      "checks": 600,
+      "match": 600,
+      "trials": 200
+    },
+    "divisible": {
+      "match": 200,
+      "trials": 200
+    },
+    "interval": {
+      "match": 200,
+      "trials": 200
+    },
+    "large_items": {
+      "match": 200,
+      "trials": 200
+    },
+    "lower_bounds": {
+      "all_bounds_valid": 200,
+      "ladder_exact": 192,
+      "median_gap_to_opt": 0.0,
+      "trials": 200,
+      "winning_bound": {
+        "L1_volume": 116,
+        "L2": 54,
+        "counting": 30
+      }
+    },
+    "max_packed": {
+      "match": 200,
+      "trials": 200
+    },
+    "online": {
+      "max_ratio": {
+        "best_fit": 1.1212,
+        "first_fit": 1.1481,
+        "harmonic": 1.4643,
+        "next_fit": 1.3929
+      },
+      "median_ratio": {
+        "best_fit": 1.037,
+        "first_fit": 1.0616,
+        "harmonic": 1.3226,
+        "next_fit": 1.2424
+      },
+      "offline_exact": 174,
+      "trials": 200
+    },
+    "solve_exact_small": {
+      "ffd_theorem_holds": 200,
+      "match": 200,
+      "trials": 200
+    },
+    "splittable": {
+      "match": 200,
+      "trials": 200
+    },
+    "variable_size": {
+      "bin_types": [
+        [
+          60,
+          5
+        ],
+        [
+          100,
+          8
+        ],
+        [
+          150,
+          11
+        ]
+      ],
+      "match": 200,
+      "trials": 200
+    }
+  },
+  "witness": {
+    "by_family": {
+      "bimodal": {
+        "censored": 0,
+        "certificate_alone": 36,
+        "exact_proven": 36,
+        "instances": 36,
+        "max_gap_bins": 0,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.0,
+        "median_ladder_gap": 0.0
+      },
+      "divisible": {
+        "censored": 0,
+        "certificate_alone": 36,
+        "exact_proven": 36,
+        "instances": 36,
+        "max_gap_bins": 0,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.0,
+        "median_ladder_gap": 0.0
+      },
+      "few_sizes": {
+        "censored": 0,
+        "certificate_alone": 36,
+        "exact_proven": 36,
+        "instances": 36,
+        "max_gap_bins": 0,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.0,
+        "median_ladder_gap": 0.0
+      },
+      "large": {
+        "censored": 0,
+        "certificate_alone": 36,
+        "exact_proven": 36,
+        "instances": 36,
+        "max_gap_bins": 0,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.0,
+        "median_ladder_gap": 0.0
+      },
+      "planted": {
+        "censored": 0,
+        "certificate_alone": 13,
+        "exact_proven": 19,
+        "instances": 36,
+        "max_gap_bins": 1,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.0,
+        "median_ladder_gap": 0.0
+      },
+      "small": {
+        "censored": 0,
+        "certificate_alone": 36,
+        "exact_proven": 36,
+        "instances": 36,
+        "max_gap_bins": 0,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.0,
+        "median_ladder_gap": 0.0
+      },
+      "triplet": {
+        "censored": 0,
+        "certificate_alone": 36,
+        "exact_proven": 36,
+        "instances": 36,
+        "max_gap_bins": 0,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.052632,
+        "median_ladder_gap": 1.0
+      },
+      "uniform": {
+        "censored": 0,
+        "certificate_alone": 33,
+        "exact_proven": 33,
+        "instances": 36,
+        "max_gap_bins": 1,
+        "median_delta_cert": 0.0,
+        "median_ladder_delta": 0.0,
+        "median_ladder_gap": 0.0
+      }
+    },
+    "by_n": {
+      "24": {
+        "censored": 0,
+        "certificate_alone": 90,
+        "exact_proven": 96,
+        "instances": 96
+      },
+      "48": {
+        "censored": 0,
+        "certificate_alone": 85,
+        "exact_proven": 85,
+        "instances": 96
+      },
+      "96": {
+        "censored": 0,
+        "certificate_alone": 87,
+        "exact_proven": 87,
+        "instances": 96
+      }
+    },
+    "censored": 0,
+    "censored_fraction": 0.0,
+    "certificate_alone": 262,
+    "doors": {
+      "branch-and-bound": 6,
+      "certificate": 236,
+      "certificate(config-lp)": 26,
+      "certificate+one-bin": 20
+    },
+    "exact_or_within_one_bin": 288,
+    "exact_proven": 268,
+    "ffd_theorem_witness": {
+      "checked_exact": 268,
+      "holds": 268
+    },
+    "instances": 288,
+    "planted_divisible_few_certificate": {
+      "certificate_alone": 85,
+      "instances": 108
+    }
+  }
+}

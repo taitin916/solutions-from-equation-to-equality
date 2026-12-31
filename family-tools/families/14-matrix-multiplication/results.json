@@ -1,0 +1,190 @@
+{
+  "cells": [
+    {
+      "cell": "1-router",
+      "checked": 240,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "doors={'zero': 54, 'identity-left': 42, 'diagonal-left': 40, 'permutation-left': 38, 'sparse-csr': 16, 'dense-ikj': 44, 'sparse-dense': 5, 'diagonal-right': 1}"
+    },
+    {
+      "cell": "2-certificate",
+      "checked": 200,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "corrupted caught 200/200 at k=20"
+    },
+    {
+      "cell": "3-chain",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "4-sparse",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "5-structured",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "6-semirings",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "7-lowrank",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "8-kronecker",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "9-powers",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "10-circulant-toeplitz",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "11-float-stability",
+      "checked": 200,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "median |error| naive=97.5 pairwise=1.5 kahan=0.5"
+    },
+    {
+      "cell": "12-strassen",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "n=64 multiplications 200704 (formula 200704) vs naive 262144, ratio 0.7656"
+    },
+    {
+      "cell": "13-blocked-ikj",
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "14-dense",
+      "checked": 240,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    }
+  ],
+  "total_checked": 3080,
+  "total_mismatches": 0,
+  "censored_fraction": 0.0,
+  "doors": {
+    "zero": 54,
+    "identity-left": 42,
+    "diagonal-left": 40,
+    "permutation-left": 38,
+    "sparse-csr": 16,
+    "dense-ikj": 44,
+    "sparse-dense": 5,
+    "diagonal-right": 1
+  },
+  "corrupted_caught": 200,
+  "float_median_errors": {
+    "naive": 97.5,
+    "pairwise": 1.5,
+    "kahan": 0.5,
+    "kahan_worse": 0
+  },
+  "strassen_n64_multiplications": 200704,
+  "strassen_formula": 200704,
+  "performance": {
+    "dense180": {
+      "ijk_s": 1.5900010990008013,
+      "ikj_s": 1.2717402400003266,
+      "blocked_s": 1.3947455480001736,
+      "ikj_ratio": 0.7998360760879485
+    },
+    "sparse300_d0.01": {
+      "csr_s": 0.0011531899999681627,
+      "dense_ikj_s": 0.014942453999537975,
+      "csr_ratio": 0.07717540907295548
+    },
+    "sparse300_d0.5": {
+      "csr_s": 2.5769480520002617,
+      "dense_ikj_s": 2.8052127880000626,
+      "csr_ratio": 0.918628370376659
+    },
+    "boolean400": {
+      "bitset_s": 0.09017777600001864,
+      "naive_dense_s": 1.0994606229996862,
+      "ratio": 0.08202001428117028
+    },
+    "kronecker30": {
+      "formed_s": 0.3066148500001873,
+      "unformed_s": 0.005106479999994917,
+      "ratio": 0.016654379264382655
+    },
+    "chain_skewed": {
+      "dims": [
+        200,
+        2,
+        200,
+        2,
+        200
+      ],
+      "optimal": 81600,
+      "left_to_right": 240000,
+      "ratio": 0.34,
+      "tree": "(0, ((1, 2), 3))"
+    }
+  },
+  "predictions": {
+    "P1_all_cells_exact": true,
+    "P2_freivalds_caught_200": true,
+    "P3_strassen_ratio<=0.80": true,
+    "P4_ikj_ratio<=0.60": false,
+    "P5_sparse_crossover": false,
+    "P6_chain_ratio<=0.20": false,
+    "P7_boolean_ratio<=0.20": true,
+    "P8_kronecker_ratio<=0.30": true,
+    "P9_kahan_median<=naive": true
+  }
+}

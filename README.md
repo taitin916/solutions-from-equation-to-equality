@@ -34,6 +34,6 @@ the solution. One reservation, once, last in [`RESERVATIONS-EN.md`](RESERVATIONS
 the deficiency moved next. Try them, discuss them with researchers you
 trust, and return with what you find.
 
-Also here: [README-AR.md](README-AR.md) — the Arabic front page; [RESERVATIONS-AR.md](RESERVATIONS-AR.md) — the reservation, Arabic; [millennium/](millennium/) — the Millennium packages ([index](millennium/README.md)); [family-tools/](family-tools/) — the family tools and their light package; [docs/index.html](docs/index.html) — Family Tools, answer and certificate, in the browser.
+Also here: [README-AR.md](README-AR.md) — the Arabic front page; [RESERVATIONS-AR.md](RESERVATIONS-AR.md) — the reservation, Arabic; [millennium/](millennium/) — the Millennium packages ([index](millennium/README.md)); [family-tools/](family-tools/) — twenty-one family tools, each a complete package ([index](family-tools/README.md)); [docs/index.html](docs/index.html) — Family Tools, answer and certificate, in the browser.
 
 Related repository: [P-vs-NP](https://github.com/taitin916/P-vs-NP) — the door: the thesis, the papers, and the closing essay.

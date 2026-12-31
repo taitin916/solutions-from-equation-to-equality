@@ -1,0 +1,87 @@
+{
+ "calibration": "300/300",
+ "count_median_ratios": {
+  "uniform-n16": 1.0049,
+  "uniform-n20": 1.001,
+  "uniform-n24": 0.9984,
+  "uniform-n28": 0.9998,
+  "equal-n16": 1.0001,
+  "equal-n20": 1.0001,
+  "equal-n24": 1.0001,
+  "equal-n28": 1.0,
+  "clustered-n16": 17.8775,
+  "clustered-n20": 15.5538,
+  "clustered-n24": 0.7516,
+  "clustered-n28": 0.585,
+  "geometric-n16": 0.9918,
+  "geometric-n20": 0.9906,
+  "geometric-n24": 0.9942,
+  "geometric-n28": 0.9989,
+  "sparse-n16": 114.8989,
+  "sparse-n20": 96.4647,
+  "sparse-n24": 94.8313,
+  "sparse-n28": 87.374,
+  "two-scale-n16": 1.3905,
+  "two-scale-n20": 1.4469,
+  "two-scale-n24": 1.1933,
+  "two-scale-n28": 1.1162
+ },
+ "ceiling_breaks": 73,
+ "ceiling_rows": 480,
+ "existence_observed": 0.8685,
+ "existence_predicted": 0.91,
+ "unplanted_ks": 0.0415,
+ "effort_median_ratio": 1.0574,
+ "asymptotics": [
+  {
+   "n": 16,
+   "pred": 104.91305914409632,
+   "exact": 96
+  },
+  {
+   "n": 20,
+   "pred": 1375.0566830421005,
+   "exact": 1404
+  },
+  {
+   "n": 24,
+   "pred": 28735.10586974537,
+   "exact": 28535
+  },
+  {
+   "n": 28,
+   "pred": 341160.97492656787,
+   "exact": 340780
+  },
+  {
+   "n": 32,
+   "pred": 5188418.506231353,
+   "exact": 5187676
+  },
+  {
+   "n": 36,
+   "pred": 79748422.22972356,
+   "exact": 79740168
+  },
+  {
+   "n": 48,
+   "pred": 275649991174.5223,
+   "exact": null
+  },
+  {
+   "n": 64,
+   "pred": 1.649464810959655e+16,
+   "exact": null
+  },
+  {
+   "n": 96,
+   "pred": 5.102231740922406e+25,
+   "exact": null
+  },
+  {
+   "n": 128,
+   "pred": 2.1121586919531683e+35,
+   "exact": null
+  }
+ ]
+}

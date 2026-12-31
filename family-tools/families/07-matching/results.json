@@ -1,0 +1,175 @@
+{
+  "cells": [
+    {
+      "cell": 1,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "bipartite max + Koenig cover",
+      "note": ""
+    },
+    {
+      "cell": 2,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "Hall deficiency witness",
+      "note": ""
+    },
+    {
+      "cell": 3,
+      "instances": 260,
+      "mismatches": 0,
+      "name": "Hungarian assignment + duals",
+      "note": "infeasible=20"
+    },
+    {
+      "cell": 4,
+      "instances": 300,
+      "mismatches": 0,
+      "name": "general max cardinality (blossom)",
+      "note": ""
+    },
+    {
+      "cell": 5,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "Tutte-Berge witness",
+      "note": ""
+    },
+    {
+      "cell": 6,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "stable matching, proposer-optimal",
+      "note": ""
+    },
+    {
+      "cell": 7,
+      "instances": 440,
+      "mismatches": 0,
+      "name": "counting perfect matchings",
+      "note": ""
+    },
+    {
+      "cell": 8,
+      "instances": 221,
+      "mismatches": 0,
+      "name": "count all + enumeration",
+      "note": ""
+    },
+    {
+      "cell": 9,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "allowed and essential edges",
+      "note": ""
+    },
+    {
+      "cell": 10,
+      "instances": 221,
+      "mismatches": 0,
+      "name": "forced/forbidden extension",
+      "note": ""
+    },
+    {
+      "cell": 11,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "bipartite edge-colouring (Koenig)",
+      "note": ""
+    },
+    {
+      "cell": 12,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "weighted general matching (subset DP)",
+      "note": ""
+    },
+    {
+      "cell": 13,
+      "instances": 399,
+      "mismatches": 0,
+      "name": "greedy maximal ratio >= 1/2",
+      "note": "min_ratio=0.5000"
+    },
+    {
+      "cell": 14,
+      "instances": 800,
+      "mismatches": 0,
+      "name": "online Ranking vs greedy",
+      "note": "adv rank=0.7476 greedy=0.5000; rand rank=0.8587 greedy=0.8576"
+    },
+    {
+      "cell": 15,
+      "instances": 229,
+      "mismatches": 0,
+      "name": "grid domino counting (Kasteleyn)",
+      "note": ""
+    },
+    {
+      "cell": 16,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "matching polynomial coefficients",
+      "note": ""
+    },
+    {
+      "cell": 17,
+      "instances": 240,
+      "mismatches": 0,
+      "name": "factor-critical / matching-covered",
+      "note": "positives={'factor_critical': 85, 'matching_covered': 80}"
+    },
+    {
+      "cell": 18,
+      "instances": 1600,
+      "mismatches": 0,
+      "name": "perfect-matching threshold door",
+      "note": "c=-1:0.028 c=0:0.350 c=1:0.705 c=2:0.877"
+    },
+    {
+      "cell": 0,
+      "instances": 3,
+      "mismatches": 0,
+      "name": "large doors inside time lines",
+      "note": ""
+    },
+    {
+      "cell": 0,
+      "instances": 3,
+      "mismatches": 0,
+      "name": "control (corruption seen, planted found)",
+      "note": ""
+    }
+  ],
+  "censored_fraction": 0.0,
+  "delta": 0.0,
+  "door_frequency": {
+    "-1": 0.0275,
+    "0": 0.35,
+    "1": 0.705,
+    "2": 0.8775
+  },
+  "greedy_min_ratio": 0.5,
+  "large_doors": {
+    "blossom_size": 300,
+    "hk_size": 2000,
+    "hungarian_total": 11897
+  },
+  "online": {
+    "adversarial": {
+      "greedy_ratio": 0.5,
+      "opt_mean": 40.0,
+      "ranking_ratio": 0.7476
+    },
+    "random": {
+      "greedy_ratio": 0.8576,
+      "opt_mean": 37.3375,
+      "ranking_ratio": 0.8587
+    }
+  },
+  "structure_positives": {
+    "factor_critical": 85,
+    "matching_covered": 80
+  },
+  "total_mismatches": 0
+}

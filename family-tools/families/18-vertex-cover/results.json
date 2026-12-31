@@ -1,0 +1,194 @@
+{
+  "cells": [
+    {
+      "cell": "01-weighted",
+      "checks": 440,
+      "mismatches": 0,
+      "routes": {
+        "bipartite-mincut": 26,
+        "chordal-peo-dp": 13,
+        "degree2-dp": 10,
+        "general-branch-and-bound": 220,
+        "treewidth-dp": 171
+      }
+    },
+    {
+      "cell": "02-unweighted",
+      "checks": 440,
+      "mismatches": 0
+    },
+    {
+      "cell": "03-decision",
+      "checks": 1758,
+      "mismatches": 0
+    },
+    {
+      "cell": "04-mis-clique-complement",
+      "checks": 440,
+      "mismatches": 0
+    },
+    {
+      "cell": "05-bipartite-konig",
+      "checks": 220,
+      "mismatches": 0
+    },
+    {
+      "cell": "06-bipartite-weighted",
+      "checks": 220,
+      "mismatches": 0
+    },
+    {
+      "cell": "07-tree-forest",
+      "checks": 220,
+      "mismatches": 0
+    },
+    {
+      "cell": "08-chordal-interval",
+      "checks": 440,
+      "interval_instances": 220,
+      "mismatches": 0
+    },
+    {
+      "cell": "09-treewidth",
+      "checks": 220,
+      "max_width": 7,
+      "mismatches": 0
+    },
+    {
+      "cell": "10-degree2",
+      "checks": 220,
+      "mismatches": 0
+    },
+    {
+      "cell": "11-kernel-fpt",
+      "checks": 1180,
+      "max_kernel_size": 13,
+      "mismatches": 0
+    },
+    {
+      "cell": "12-lp-persistency",
+      "checks": 1320,
+      "max_integrality_gap": 1.381,
+      "mismatches": 0
+    },
+    {
+      "cell": "13-approximations",
+      "checks": 880,
+      "mismatches": 0,
+      "worst_ratio": {
+        "greedy": 1.2727,
+        "lp_rounding": 2.0,
+        "matching": 2.0,
+        "primal_dual": 2.0
+      }
+    },
+    {
+      "cell": "14-counting",
+      "checks": 880,
+      "mismatches": 0
+    },
+    {
+      "cell": "15-partial",
+      "checks": 1540,
+      "mismatches": 0
+    },
+    {
+      "cell": "16-connected",
+      "checks": 220,
+      "infeasible_instances": 24,
+      "mismatches": 0
+    },
+    {
+      "cell": "17-total",
+      "checks": 220,
+      "infeasible_instances": 76,
+      "mismatches": 0
+    },
+    {
+      "cell": "18-edge-cover",
+      "checks": 221,
+      "mismatches": 0
+    },
+    {
+      "cell": "19-hypergraph",
+      "checks": 221,
+      "mismatches": 0
+    },
+    {
+      "cell": "20-reductions-edge-cases",
+      "checks": 228,
+      "mismatches": 0
+    },
+    {
+      "cell": "control",
+      "checks": 4,
+      "mismatches": 0
+    },
+    {
+      "bipartite_opt": 997,
+      "cell": "21-scale",
+      "checks": 54,
+      "chordal_opt": 1865,
+      "chordal_width": 7,
+      "general_lp_gap_max": 1.1765,
+      "general_nodes_max": 139,
+      "general_opts": [
+        39,
+        37,
+        40,
+        38,
+        35,
+        35,
+        38,
+        37,
+        36,
+        38,
+        39,
+        38,
+        37,
+        38,
+        39,
+        36,
+        34,
+        37,
+        40,
+        36
+      ],
+      "grid_width": 12,
+      "lp_rounding_cost": 1000,
+      "lp_value": 500.0,
+      "mismatches": 0,
+      "planted_kernel_size": 0,
+      "tree_opt": 8054
+    },
+    {
+      "cell": "fresh-01-weighted",
+      "checks": 440,
+      "mismatches": 0,
+      "routes": {
+        "bipartite-mincut": 21,
+        "chordal-peo-dp": 28,
+        "degree2-dp": 12,
+        "general-branch-and-bound": 220,
+        "treewidth-dp": 159
+      }
+    },
+    {
+      "cell": "fresh-05-bipartite-konig",
+      "checks": 220,
+      "mismatches": 0
+    },
+    {
+      "cell": "fresh-14-counting",
+      "checks": 880,
+      "mismatches": 0
+    }
+  ],
+  "censored_cases": 0,
+  "censored_fraction": 0.0,
+  "date": "2026-12-30",
+  "delta": 0.0,
+  "family": "vertex-cover",
+  "total_checks": 13126,
+  "total_mismatches": 0
+}

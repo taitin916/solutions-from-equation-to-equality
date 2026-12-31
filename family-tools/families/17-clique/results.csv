@@ -1,0 +1,26 @@
+cell,name,instances,mismatches,censored,note
+0,control,12,0,0,
+1,k-clique decision,220,0,0,
+2,maximum independent set,220,0,0,
+3,minimum vertex cover,220,0,0,konig=124
+4,weighted maximum clique,220,0,0,
+5,weighted MIS / min weight cover,220,0,0,
+6,maximal clique enumeration,220,0,0,
+7,counting maximum cliques,220,0,0,
+8,minimum clique cover,220,0,0,
+9,edge clique cover,220,0,0,
+10,chordal island,220,0,0,
+11,interval island,220,0,0,
+12,split island,220,0,0,
+13,bipartite island / Konig,220,0,0,
+14,bounded-degeneracy route,220,0,0,
+15,"k-clique counting k=3,4,5",220,0,0,
+16,reductions / SAT encoding,220,0,0,
+17,"Ramsey R(3,3)=6 R(3,4)=9",4,0,0,nodes=11/1
+18,clique percolation k=3,220,0,0,
+19,heuristic + certified gap,220,0,0,median_delta=0.0000
+20,Turan/Mantel bound certificates,220,0,0,
+21,maximum clique exact,220,0,0,
+22,"random G(50,p) omega door",200,0,0,
+23,planted clique door,120,0,0,
+24,islands at scale / dense exact,25,0,0,

@@ -1,0 +1,247 @@
+{
+  "cells": {
+    "balanced_32bit": {
+      "cases": 30,
+      "censored": 0,
+      "complete": 30,
+      "door_capture": {
+        "fermat": 30,
+        "primality": 30
+      },
+      "ok": 30
+    },
+    "balanced_48bit": {
+      "cases": 30,
+      "censored": 0,
+      "complete": 30,
+      "door_capture": {
+        "fermat": 6,
+        "pminus1": 16,
+        "primality": 30,
+        "rho": 8
+      },
+      "ok": 30
+    },
+    "balanced_64bit": {
+      "cases": 30,
+      "censored": 0,
+      "complete": 30,
+      "door_capture": {
+        "pminus1": 15,
+        "primality": 30,
+        "rho": 15
+      },
+      "ok": 30
+    },
+    "balanced_80bit": {
+      "cases": 10,
+      "censored": 0,
+      "complete": 10,
+      "door_capture": {
+        "pminus1": 5,
+        "primality": 10,
+        "rho": 5
+      },
+      "ok": 10
+    },
+    "censoring_128bit": {
+      "cases": 10,
+      "censored": 10,
+      "complete": 0,
+      "door_capture": {
+        "censored": 10
+      },
+      "ok": 10
+    },
+    "close_factors": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "fermat": 200,
+        "primality": 200
+      },
+      "ok": 200
+    },
+    "downstream": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "primality": 199,
+        "trial": 186
+      },
+      "ok": 200
+    },
+    "edge_sign": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "fermat": 1,
+        "pminus1": 2,
+        "primality": 126,
+        "rho": 2,
+        "trial": 146
+      },
+      "ok": 200
+    },
+    "large_primes_bpsw": {
+      "cases": 3,
+      "censored": 0,
+      "complete": 3,
+      "door_capture": {
+        "primality": 3
+      },
+      "ok": 3
+    },
+    "many_small_factors": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "primality": 192,
+        "trial": 200
+      },
+      "ok": 200
+    },
+    "primality": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "primality": 200
+      },
+      "ok": 200
+    },
+    "primality_traps": {
+      "cases": 29,
+      "censored": 0,
+      "complete": 29,
+      "door_capture": {
+        "primality": 29,
+        "trial": 29
+      },
+      "ok": 29
+    },
+    "prime_powers": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "perfect-power": 200,
+        "primality": 200
+      },
+      "ok": 200
+    },
+    "random_small": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "fermat": 11,
+        "pminus1": 9,
+        "primality": 200,
+        "rho": 9,
+        "trial": 184
+      },
+      "ok": 200
+    },
+    "smooth_pminus1": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "pminus1": 167,
+        "primality": 200,
+        "rho": 33
+      },
+      "ok": 200
+    },
+    "unbalanced": {
+      "cases": 200,
+      "censored": 0,
+      "complete": 200,
+      "door_capture": {
+        "pminus1": 178,
+        "primality": 200,
+        "rho": 22
+      },
+      "ok": 200
+    }
+  },
+  "censored_fraction_exact": 0.0,
+  "censoring": {
+    "cases": 10,
+    "completed": 0,
+    "deltas": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "controls": {
+    "corrupted_certificate_rejected": true,
+    "strong_pseudoprime_rejected": true
+  },
+  "delta_exact": 0.0,
+  "exact_cases": 1932,
+  "exact_ok": 1932,
+  "fermat_capture_rate": 1.0,
+  "pminus1_capture_rate": 0.835,
+  "predictions": {
+    "P1_exact_zero_mismatch": true,
+    "P2_door_capture_at_least_90pct": false,
+    "P3_rho_slope_in_band": true,
+    "P4_censoring_honest": true,
+    "P5_traps_composite": true
+  },
+  "rho_points": 28,
+  "rho_slope": 0.46363513446036914,
+  "scaling": {
+    "32": {
+      "cases": 30,
+      "median_rho_ops": null,
+      "rho_cases": 0,
+      "split_doors": {
+        "fermat": 30
+      }
+    },
+    "48": {
+      "cases": 30,
+      "median_rho_ops": 3582.0000000000005,
+      "rho_cases": 8,
+      "split_doors": {
+        "fermat": 6,
+        "pminus1": 16,
+        "rho": 8
+      }
+    },
+    "64": {
+      "cases": 30,
+      "median_rho_ops": 59134.0,
+      "rho_cases": 15,
+      "split_doors": {
+        "pminus1": 15,
+        "rho": 15
+      }
+    },
+    "80": {
+      "cases": 10,
+      "median_rho_ops": 789117.9999999991,
+      "rho_cases": 5,
+      "split_doors": {
+        "pminus1": 5,
+        "rho": 5
+      }
+    }
+  },
+  "total_cases": 1942
+}

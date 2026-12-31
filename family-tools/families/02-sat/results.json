@@ -1,0 +1,115 @@
+{
+  "total_mismatches": 0,
+  "rows": [
+    {
+      "cell": "cell1",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell2",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell3",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell4",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell5-xor",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell6-classify",
+      "instances": 200,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell7-count",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell8-enumerate",
+      "instances": 200,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell9-maxsat",
+      "instances": 200,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell10-mus",
+      "instances": 200,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell11-12-backbone-lex",
+      "instances": 200,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell13-entail-equiv",
+      "instances": 200,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell14-uniform-sample",
+      "instances": 4000,
+      "mismatches": 0,
+      "note": "models=7 max_rel_dev=0.094"
+    },
+    {
+      "cell": "cell15-assumptions",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "islands-n300",
+      "instances": 5,
+      "mismatches": 0,
+      "note": "2sat:UNSAT horn:SAT dual-horn:SAT renamable-horn:SAT xor:UNSAT"
+    },
+    {
+      "cell": "cell16-threshold-n40",
+      "instances": 20,
+      "mismatches": 0,
+      "note": "sat=10/20"
+    },
+    {
+      "cell": "cell17-door",
+      "instances": 400,
+      "mismatches": 0,
+      "note": "a=4.26: median=126.5 pred=147.9 ratio=0.855 mean=249.9/259.5 a=5.0: median=28.5 pred=28.3 ratio=1.007 mean=48.7/53.8"
+    },
+    {
+      "cell": "cell18-structured-control",
+      "instances": 5,
+      "mismatches": 0,
+      "note": "count 11->17 after one flipped literal"
+    }
+  ],
+  "delta": 0.0,
+  "censored_fraction": 0.0
+}

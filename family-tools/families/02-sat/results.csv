@@ -1,0 +1,19 @@
+cell,instances,mismatches,note
+cell1,220,0,
+cell2,220,0,
+cell3,220,0,
+cell4,220,0,
+cell5-xor,220,0,
+cell6-classify,200,0,
+cell7-count,220,0,
+cell8-enumerate,200,0,
+cell9-maxsat,200,0,
+cell10-mus,200,0,
+cell11-12-backbone-lex,200,0,
+cell13-entail-equiv,200,0,
+cell14-uniform-sample,4000,0,models=7 max_rel_dev=0.094
+cell15-assumptions,220,0,
+islands-n300,5,0,2sat:UNSAT horn:SAT dual-horn:SAT renamable-horn:SAT xor:UNSAT
+cell16-threshold-n40,20,0,sat=10/20
+cell17-door,400,0,a=4.26: median=126.5 pred=147.9 ratio=0.855 mean=249.9/259.5 a=5.0: median=28.5 pred=28.3 ratio=1.007 mean=48.7/53.8
+cell18-structured-control,5,0,count 11->17 after one flipped literal

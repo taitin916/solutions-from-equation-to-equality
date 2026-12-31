@@ -1,0 +1,123 @@
+{
+  "by_n": {
+    "24": {
+      "median_delta_cert": 3.350589810544286e-07,
+      "reference_censored": 0,
+      "router_censored": 0,
+      "router_exact": 69,
+      "rows": 144
+    },
+    "40": {
+      "median_delta_cert": 2.5058155830872596e-08,
+      "reference_censored": 0,
+      "router_censored": 0,
+      "router_exact": 69,
+      "rows": 144
+    },
+    "64": {
+      "median_delta_cert": 4.645119671208967e-09,
+      "reference_censored": 64,
+      "router_censored": 0,
+      "router_exact": 70,
+      "rows": 144
+    }
+  },
+  "calibration": {
+    "approx": {
+      "passed": 300,
+      "total": 300
+    },
+    "control_corrupted_lb": {
+      "passed": 300,
+      "total": 300
+    },
+    "control_flipped_number": {
+      "passed": 300,
+      "total": 300
+    },
+    "count": {
+      "passed": 300,
+      "total": 300
+    },
+    "enumerate": {
+      "passed": 300,
+      "total": 300
+    },
+    "exact": {
+      "passed": 300,
+      "total": 300
+    },
+    "k_way": {
+      "passed": 70,
+      "total": 70
+    },
+    "preassigned": {
+      "passed": 300,
+      "total": 300
+    },
+    "verify": {
+      "passed": 300,
+      "total": 300
+    }
+  },
+  "certificate_violations": 0,
+  "cheapest_predicted_exact": {
+    "dp": 144,
+    "mitm": 288
+  },
+  "door_used": {
+    "certificate": 432
+  },
+  "family_router_exact": {
+    "clustered": 19,
+    "geometric": 63,
+    "near-equal": 18,
+    "planted-perfect": 18,
+    "two-giants": 72,
+    "uniform": 18
+  },
+  "family_rows": {
+    "clustered": 72,
+    "geometric": 72,
+    "near-equal": 72,
+    "planted-perfect": 72,
+    "two-giants": 72,
+    "uniform": 72
+  },
+  "grid_rows": 432,
+  "max_true_delta": 0.0007536088435541765,
+  "planted_perfect": {
+    "24": {
+      "heuristic_perfect": 6,
+      "router_exact": 6,
+      "rows": 24
+    },
+    "40": {
+      "heuristic_perfect": 6,
+      "router_exact": 6,
+      "rows": 24
+    },
+    "64": {
+      "heuristic_perfect": 6,
+      "router_exact": 6,
+      "rows": 24
+    }
+  },
+  "reference_censored": 64,
+  "reference_known_rows": 368,
+  "router_censored": 0,
+  "router_exact_or_certified": 432,
+  "two_giants": {
+    "heuristic_delta_above_max": 0,
+    "heuristic_optimal_known": 72,
+    "known_rows": 72,
+    "router_exact": 72,
+    "rows": 72
+  },
+  "uniform_n64_b64": {
+    "median_delta_cert": 2.6698917554298043e-06,
+    "reference_censored": 6,
+    "router_exact": 0,
+    "rows": 6
+  }
+}

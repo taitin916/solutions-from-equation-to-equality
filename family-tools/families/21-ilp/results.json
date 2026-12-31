@@ -1,0 +1,173 @@
+{
+  "seed_base": 91000000,
+  "fresh": false,
+  "scipy": true,
+  "total_checks": 4292,
+  "mismatches": 1,
+  "delta": 0.00023299161230195712,
+  "censored_fraction": 0.0,
+  "seconds": 328.92,
+  "cells": [
+    {
+      "cell": 1,
+      "name": "pure LP vs HiGHS + certificates",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": "statuses {'unbounded': 38, 'infeasible': 84, 'optimal': 98}"
+    },
+    {
+      "cell": 2,
+      "name": "binary ILP vs brute force",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 3,
+      "name": "general integer vs brute force",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 4,
+      "name": "mixed-integer vs brute force",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 5,
+      "name": "infeasible (LP and integer-only)",
+      "checks": 160,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 6,
+      "name": "unbounded vs infeasible honesty",
+      "checks": 160,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 7,
+      "name": "TU islands take the LP door",
+      "checks": 240,
+      "mismatches": 0,
+      "notes": "routes {'lp-tu': 240}"
+    },
+    {
+      "cell": 8,
+      "name": "knapsack DP / meet-in-the-middle",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": "routes {'knapsack-dp': 150, 'knapsack-mitm': 70}"
+    },
+    {
+      "cell": 9,
+      "name": "assignment Hungarian door",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 10,
+      "name": "cover cuts valid, bound moves right",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": "1207 cuts, bound moved in 209"
+    },
+    {
+      "cell": 11,
+      "name": "presolve + probing keep all feasible",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": "739 variables tightened in total"
+    },
+    {
+      "cell": 12,
+      "name": "pool / counting optima",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 13,
+      "name": "k best distinct solutions",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 14,
+      "name": "lexicographic second objective",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 15,
+      "name": "decision with objective cutoff",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 16,
+      "name": "duals, shadow prices, RHS ranges",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": "691 finite-difference checks"
+    },
+    {
+      "cell": 17,
+      "name": "Farkas certificates",
+      "checks": 160,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 18,
+      "name": "IIS deletion filter",
+      "checks": 120,
+      "mismatches": 0,
+      "notes": "mean IIS size 3.56"
+    },
+    {
+      "cell": 19,
+      "name": "heuristic incumbent + gap certificate",
+      "checks": 220,
+      "mismatches": 0,
+      "notes": "found 134/141 feasible, mean certified gap 0.764"
+    },
+    {
+      "cell": 20,
+      "name": "alternative optima detection",
+      "checks": 200,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 21,
+      "name": "exact rational coefficients",
+      "checks": 161,
+      "mismatches": 0,
+      "notes": ""
+    },
+    {
+      "cell": 22,
+      "name": "scale cells inside their lines",
+      "checks": 3,
+      "mismatches": 1,
+      "notes": "knapsack n=300 cap=20000 5.07s obj 13926 <= LP bound 13926.9; assignment 120x120 0.30s obj 1507; sparse binary n=60 5.57s optimal obj 212 nodes 3 gap 0"
+    },
+    {
+      "cell": 23,
+      "name": "control: corruption is seen",
+      "checks": 8,
+      "mismatches": 0,
+      "notes": ""
+    }
+  ]
+}

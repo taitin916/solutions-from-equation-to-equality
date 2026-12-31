@@ -1,0 +1,194 @@
+[
+  {
+    "cell": 1,
+    "name": "classification/router",
+    "checked": 300,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 2,
+    "name": "certificates both ways + control",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "corrupted_caught": "200/200",
+    "certificate_types": {
+      "degree": 100,
+      "bipartite_imbalance": 12,
+      "toughness": 40,
+      "not_strongly_connected": 26,
+      "disconnected": 8,
+      "directed_degree": 14
+    }
+  },
+  {
+    "cell": 3,
+    "name": "counting cycles and paths",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 4,
+    "name": "lexicographically smallest",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 5,
+    "name": "path with specified endpoints",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 6,
+    "name": "longest path and cycle",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 7,
+    "name": "sufficient conditions + constructions",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 8,
+    "name": "bipartite + parity obstruction",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 9,
+    "name": "grid graphs with obstacles",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 10,
+    "name": "weighted min/max/bottleneck (TSP door)",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 11,
+    "name": "precedence + forced/forbidden",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 12,
+    "name": "enumeration of k cycles, cap declared",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "cap_bit_instances": 95
+  },
+  {
+    "cell": 13,
+    "name": "pruned backtracking, sparse",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "median_nodes": 12
+  },
+  {
+    "cell": 15,
+    "name": "existence by subset DP, dir+undir",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0
+  },
+  {
+    "cell": 14,
+    "name": "rotation-extension, Dirac n=120",
+    "checked": 50,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "solved_fraction": 1.0,
+    "median_seconds": 0.0885
+  },
+  {
+    "cell": 16,
+    "name": "backtracking vs DP, sparse planted n=20",
+    "checked": 20,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "median_backtracking_s": 0.0005,
+    "median_dp_s": 0.8135
+  },
+  {
+    "cell": 17,
+    "name": "counting DP vs DFS reference, n=12",
+    "checked": 10,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "median_dp_s": 0.0131,
+    "median_ref_s": 0.4263,
+    "speedup": 32.6
+  },
+  {
+    "cell": 18,
+    "name": "certificate door alone, n=30 p=0.15",
+    "checked": 200,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "decided_fraction": 0.81
+  },
+  {
+    "cell": 19,
+    "name": "large planted n=500, certificate-audited",
+    "checked": 1,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0,
+    "censored_fraction": 0.0,
+    "method": "rotation-extension",
+    "seconds": 1.202
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "cells": [
+    {
+      "cell": "router_single_source",
+      "checked": 240,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": "routes={'bfs': 40, 'zero_one_bfs': 40, 'dial': 43, 'dijkstra': 42, 'dag_dp': 42, 'bellman_ford': 33}"
+    },
+    {
+      "cell": "certificate",
+      "checked": 200,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": "corrupted_label_caught=200/200"
+    },
+    {
+      "cell": "negative_cycle",
+      "checked": 200,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "count_and_lexicographic",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": "zero_cycle_count_inf=True"
+    },
+    {
+      "cell": "k_shortest_yen",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "replacement_and_slack",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "disjoint_pair_suurballe",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "widest_and_minimax",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "multi_source",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "all_pairs",
+      "checked": 210,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": "chosen={'repeated_bfs': 70, 'floyd_warshall': 123, 'johnson': 17}"
+    },
+    {
+      "cell": "pareto_bicriteria",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "constrained_shortest",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "longest_dag_and_simple",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    },
+    {
+      "cell": "astar_and_bidirectional",
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "detail": ""
+    }
+  ],
+  "performance": {
+    "grid": {
+      "uni_settled": 26181,
+      "bi_settled": 18320,
+      "ratio": 0.6997440892250105,
+      "dist": 160
+    },
+    "astar": {
+      "median_ratio": 0.27459999999999996,
+      "ratios": [
+        0.33046609321864373,
+        0.269,
+        0.2428,
+        0.3056,
+        0.3442,
+        0.22224444888977796,
+        0.2718,
+        0.2528,
+        0.2462,
+        0.3492,
+        0.2434,
+        0.294,
+        0.326,
+        0.312,
+        0.2578,
+        0.3254,
+        0.2774,
+        0.2568,
+        0.2534,
+        0.3555422168867547
+      ]
+    },
+    "all_pairs": {
+      "sparse_m": 587,
+      "dense_m": 11201,
+      "sparse_johnson_s": 0.08428876299967669,
+      "sparse_floyd_s": 0.3125505759999214,
+      "dense_johnson_s": 0.7144991929999378,
+      "dense_floyd_s": 0.5066136080004071
+    },
+    "zero_one": {
+      "m": 79995,
+      "zero_one_bfs_s": 0.1828322979999939,
+      "dijkstra_s": 0.31024565799998527
+    },
+    "large_sparse": {
+      "n": 50000,
+      "m": 249996,
+      "seconds": 2.9903483819998655,
+      "algorithm": "dijkstra",
+      "settled": 50000,
+      "dist_last": 58,
+      "certificate_ok": true,
+      "delta_cert": 0.0
+    }
+  },
+  "total_checked": 3050,
+  "total_mismatches": 0,
+  "total_censored": 0
+}

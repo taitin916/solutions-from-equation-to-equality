@@ -31,6 +31,6 @@
 واحدة، أخيرًا في [`RESERVATIONS-AR.md`](RESERVATIONS-AR.md): أين انتقل القصور بعدها. جرّبوها
 وناقشوها مع باحثين تثقون بهم وارجعوا بما تجدون.
 
-وهنا أيضًا: [README.md](README.md) — الصفحة الأمامية بالإنجليزية؛ [RESERVATIONS-EN.md](RESERVATIONS-EN.md) — التحفظ بالإنجليزية؛ [millennium/](millennium/) — حزم الألفية ([الفهرس](millennium/README.md))؛ [family-tools/](family-tools/) — أدوات العائلات وحزمتها الخفيفة؛ [docs/index.html](docs/index.html) — أدوات العائلات، إجابة وشهادة، في المتصفح.
+وهنا أيضًا: [README.md](README.md) — الصفحة الأمامية بالإنجليزية؛ [RESERVATIONS-EN.md](RESERVATIONS-EN.md) — التحفظ بالإنجليزية؛ [millennium/](millennium/) — حزم الألفية ([الفهرس](millennium/README.md))؛ [family-tools/](family-tools/) — أدوات إحدى وعشرين عائلة، كل واحدة حزمة كاملة ([الفهرس](family-tools/README-AR.md))؛ [docs/index.html](docs/index.html) — أدوات العائلات، إجابة وشهادة، في المتصفح.
 
 مستودع مرتبط: [P-vs-NP](https://github.com/taitin916/P-vs-NP) — الباب: الأطروحة والورقتان والمقال الختامي.

@@ -1,0 +1,20 @@
+cell,name,checked,mismatches,censored,delta,censored_fraction
+1,classification/router,300,0,0,0.0,0.0
+2,certificates both ways + control,200,0,0,0.0,0.0
+3,counting cycles and paths,200,0,0,0.0,0.0
+4,lexicographically smallest,200,0,0,0.0,0.0
+5,path with specified endpoints,200,0,0,0.0,0.0
+6,longest path and cycle,200,0,0,0.0,0.0
+7,sufficient conditions + constructions,200,0,0,0.0,0.0
+8,bipartite + parity obstruction,200,0,0,0.0,0.0
+9,grid graphs with obstacles,200,0,0,0.0,0.0
+10,weighted min/max/bottleneck (TSP door),200,0,0,0.0,0.0
+11,precedence + forced/forbidden,200,0,0,0.0,0.0
+12,"enumeration of k cycles, cap declared",200,0,0,0.0,0.0
+13,"pruned backtracking, sparse",200,0,0,0.0,0.0
+15,"existence by subset DP, dir+undir",200,0,0,0.0,0.0
+14,"rotation-extension, Dirac n=120",50,0,0,0.0,0.0
+16,"backtracking vs DP, sparse planted n=20",20,0,0,0.0,0.0
+17,"counting DP vs DFS reference, n=12",10,0,0,0.0,0.0
+18,"certificate door alone, n=30 p=0.15",200,0,0,0.0,0.0
+19,"large planted n=500, certificate-audited",1,0,0,0.0,0.0

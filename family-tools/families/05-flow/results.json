@@ -1,0 +1,122 @@
+{
+  "cells": [
+    {
+      "cell": "1_circulation_lower_bounds_demands",
+      "cases": 200,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "2_gomory_hu_all_pairs",
+      "cases": 250,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "21 pairs per case"
+    },
+    {
+      "cell": "3a_edge_disjoint_paths",
+      "cases": 250,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "3b_vertex_disjoint_paths",
+      "cases": 250,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "4_bipartite_matching_koenig",
+      "cases": 300,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "5_multi_source_sink_vertex_caps",
+      "cases": 200,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "6_sensitivity_saturated_edges",
+      "cases": 250,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "479 saturated edges classified"
+    },
+    {
+      "cell": "7_router_doors_and_hard_shore",
+      "cases": 19,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "8_max_flow_min_cut",
+      "cases": 300,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "9_min_cost_flow",
+      "cases": 200,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": ""
+    },
+    {
+      "cell": "10_large_networks",
+      "cases": 3,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "timings in results.json"
+    },
+    {
+      "cell": "control",
+      "cases": 3,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "note": "base=8 corrupted=4 over_capacity_rejected=True planted=2"
+    }
+  ],
+  "total_cases": 2225,
+  "total_mismatches": 0,
+  "delta": 0.0,
+  "censored_fraction": 0.0,
+  "control_ok": true,
+  "large_timings": {
+    "grid_30x30": {
+      "seconds": 0.0019,
+      "value": 6,
+      "delta": 0.0
+    },
+    "random_n500_m5000": {
+      "seconds": 0.0751,
+      "value": 89,
+      "delta": 0.0
+    },
+    "bipartite_200x200": {
+      "seconds": 0.0076,
+      "matching": 197,
+      "cover": 197
+    }
+  }
+}

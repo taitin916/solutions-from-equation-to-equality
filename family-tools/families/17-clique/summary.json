@@ -1,0 +1,303 @@
+{
+  "cells": [
+    {
+      "cell": 0,
+      "censored": 0,
+      "instances": 12,
+      "mismatches": 0,
+      "name": "control",
+      "note": ""
+    },
+    {
+      "cell": 1,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "k-clique decision",
+      "note": ""
+    },
+    {
+      "cell": 2,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "maximum independent set",
+      "note": ""
+    },
+    {
+      "cell": 3,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "minimum vertex cover",
+      "note": "konig=124"
+    },
+    {
+      "cell": 4,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "weighted maximum clique",
+      "note": ""
+    },
+    {
+      "cell": 5,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "weighted MIS / min weight cover",
+      "note": ""
+    },
+    {
+      "cell": 6,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "maximal clique enumeration",
+      "note": ""
+    },
+    {
+      "cell": 7,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "counting maximum cliques",
+      "note": ""
+    },
+    {
+      "cell": 8,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "minimum clique cover",
+      "note": ""
+    },
+    {
+      "cell": 9,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "edge clique cover",
+      "note": ""
+    },
+    {
+      "cell": 10,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "chordal island",
+      "note": ""
+    },
+    {
+      "cell": 11,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "interval island",
+      "note": ""
+    },
+    {
+      "cell": 12,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "split island",
+      "note": ""
+    },
+    {
+      "cell": 13,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "bipartite island / Konig",
+      "note": ""
+    },
+    {
+      "cell": 14,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "bounded-degeneracy route",
+      "note": ""
+    },
+    {
+      "cell": 15,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "k-clique counting k=3,4,5",
+      "note": ""
+    },
+    {
+      "cell": 16,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "reductions / SAT encoding",
+      "note": ""
+    },
+    {
+      "cell": 17,
+      "censored": 0,
+      "instances": 4,
+      "mismatches": 0,
+      "name": "Ramsey R(3,3)=6 R(3,4)=9",
+      "note": "nodes=11/1"
+    },
+    {
+      "cell": 18,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "clique percolation k=3",
+      "note": ""
+    },
+    {
+      "cell": 19,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "heuristic + certified gap",
+      "note": "median_delta=0.0000"
+    },
+    {
+      "cell": 20,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "Turan/Mantel bound certificates",
+      "note": ""
+    },
+    {
+      "cell": 21,
+      "censored": 0,
+      "instances": 220,
+      "mismatches": 0,
+      "name": "maximum clique exact",
+      "note": ""
+    },
+    {
+      "cell": 22,
+      "censored": 0,
+      "instances": 200,
+      "mismatches": 0,
+      "name": "random G(50,p) omega door",
+      "note": ""
+    },
+    {
+      "cell": 23,
+      "censored": 0,
+      "instances": 120,
+      "mismatches": 0,
+      "name": "planted clique door",
+      "note": ""
+    },
+    {
+      "cell": 24,
+      "censored": 0,
+      "instances": 25,
+      "mismatches": 0,
+      "name": "islands at scale / dense exact",
+      "note": ""
+    }
+  ],
+  "extra": {
+    "heuristic_gap_max": 0.4,
+    "heuristic_gap_median": 0.0,
+    "konig_route_instances": 124,
+    "planted": {
+      "11": {
+        "censored": 0,
+        "exact_found": 1,
+        "find_rate": 1.0,
+        "heuristic_found": 29
+      },
+      "14": {
+        "censored": 0,
+        "exact_found": 0,
+        "find_rate": 1.0,
+        "heuristic_found": 30
+      },
+      "17": {
+        "censored": 0,
+        "exact_found": 0,
+        "find_rate": 1.0,
+        "heuristic_found": 30
+      },
+      "8": {
+        "censored": 0,
+        "exact_found": 0,
+        "find_rate": 1.0,
+        "heuristic_found": 30
+      }
+    },
+    "ramsey": {
+      "R33": {
+        "construction_edges": 5,
+        "construction_nodes": 4,
+        "nonexistence_nodes": 11
+      },
+      "R33_brute_graphs_checked": 32768,
+      "R34": {
+        "construction_edges": 12,
+        "construction_nodes": 11,
+        "nonexistence_nodes": 1
+      },
+      "R34_degree_argument": "deg=3 forced, sum 27 odd"
+    },
+    "random_omega": {
+      "0.3": {
+        "alpha1": 5,
+        "median_omega": 5.0,
+        "median_ratio": 1.0,
+        "omega_max": 6,
+        "omega_min": 5
+      },
+      "0.5": {
+        "alpha1": 8,
+        "median_omega": 7.0,
+        "median_ratio": 0.875,
+        "omega_max": 9,
+        "omega_min": 7
+      },
+      "0.7": {
+        "alpha1": 12,
+        "median_omega": 11.0,
+        "median_ratio": 0.9166666666666666,
+        "omega_max": 12,
+        "omega_min": 10
+      },
+      "0.9": {
+        "alpha1": 25,
+        "median_omega": 22.0,
+        "median_ratio": 0.88,
+        "omega_max": 25,
+        "omega_min": 18
+      }
+    },
+    "scale": {
+      "bipartite_vc_1000_1000": {
+        "cover": 992
+      },
+      "chordal_5000": {
+        "omega": 8
+      },
+      "dense_exact_100": {
+        "median_omega": 9.0
+      },
+      "interval_5000": {
+        "omega": 82
+      },
+      "sparse_degeneracy_20000": {
+        "degeneracy": 11,
+        "size": 12
+      },
+      "split_5000": {
+        "omega": 50
+      }
+    }
+  },
+  "total_censored": 0,
+  "total_instances": 4761,
+  "total_mismatches": 0
+}

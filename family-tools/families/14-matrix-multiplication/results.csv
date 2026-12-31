@@ -1,0 +1,15 @@
+cell,checked,mismatches,delta,censored_fraction,note
+1-router,240,0,0.0,0.0,"doors={'zero': 54, 'identity-left': 42, 'diagonal-left': 40, 'permutation-left': 38, 'sparse-csr': 16, 'dense-ikj': 44, 'sparse-dense': 5, 'diagonal-right': 1}"
+2-certificate,200,0,0.0,0.0,corrupted caught 200/200 at k=20
+3-chain,220,0,0.0,0.0,
+4-sparse,220,0,0.0,0.0,
+5-structured,220,0,0.0,0.0,
+6-semirings,220,0,0.0,0.0,
+7-lowrank,220,0,0.0,0.0,
+8-kronecker,220,0,0.0,0.0,
+9-powers,220,0,0.0,0.0,
+10-circulant-toeplitz,220,0,0.0,0.0,
+11-float-stability,200,0,0.0,0.0,median |error| naive=97.5 pairwise=1.5 kahan=0.5
+12-strassen,220,0,0.0,0.0,"n=64 multiplications 200704 (formula 200704) vs naive 262144, ratio 0.7656"
+13-blocked-ikj,220,0,0.0,0.0,
+14-dense,240,0,0.0,0.0,

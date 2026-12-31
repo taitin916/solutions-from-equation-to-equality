@@ -1,0 +1,21 @@
+cell,name,instances,mismatches,note
+1,bipartite max + Koenig cover,220,0,
+2,Hall deficiency witness,220,0,
+3,Hungarian assignment + duals,260,0,infeasible=20
+4,general max cardinality (blossom),300,0,
+5,Tutte-Berge witness,220,0,
+6,"stable matching, proposer-optimal",220,0,
+7,counting perfect matchings,440,0,
+8,count all + enumeration,221,0,
+9,allowed and essential edges,220,0,
+10,forced/forbidden extension,221,0,
+11,bipartite edge-colouring (Koenig),220,0,
+12,weighted general matching (subset DP),220,0,
+13,greedy maximal ratio >= 1/2,399,0,min_ratio=0.5000
+14,online Ranking vs greedy,800,0,adv rank=0.7476 greedy=0.5000; rand rank=0.8587 greedy=0.8576
+15,grid domino counting (Kasteleyn),229,0,
+16,matching polynomial coefficients,220,0,
+17,factor-critical / matching-covered,240,0,"positives={'factor_critical': 85, 'matching_covered': 80}"
+18,perfect-matching threshold door,1600,0,c=-1:0.028 c=0:0.350 c=1:0.705 c=2:0.877
+0,large doors inside time lines,3,0,
+0,"control (corruption seen, planted found)",3,0,

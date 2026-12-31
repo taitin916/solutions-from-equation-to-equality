@@ -1,0 +1,91 @@
+{
+  "edge_classes": {
+    "1": 215,
+    "2": 5
+  },
+  "mycielski": {
+    "M3": {
+      "n": 5,
+      "chi": 3,
+      "omega": 2
+    },
+    "M4": {
+      "n": 11,
+      "chi": 4,
+      "omega": 2
+    },
+    "M5": {
+      "n": 23,
+      "chi": 5,
+      "omega": 2
+    }
+  },
+  "random_chi": {
+    "0.1": {
+      "median_chi": 3.0,
+      "alpha1": 18,
+      "prediction": 1.556,
+      "median_ratio": 1.929
+    },
+    "0.3": {
+      "median_chi": 5.0,
+      "alpha1": 10,
+      "prediction": 2.8,
+      "median_ratio": 1.786
+    },
+    "0.5": {
+      "median_chi": 7.0,
+      "alpha1": 6,
+      "prediction": 4.667,
+      "median_ratio": 1.5
+    },
+    "0.7": {
+      "median_chi": 10.0,
+      "alpha1": 4,
+      "prediction": 7.0,
+      "median_ratio": 1.429
+    }
+  },
+  "planted_door": {
+    "4": {
+      "found": 50,
+      "of": 50,
+      "heuristic": 31,
+      "censored": 0
+    },
+    "6": {
+      "found": 50,
+      "of": 50,
+      "heuristic": 31,
+      "censored": 0
+    },
+    "8": {
+      "found": 50,
+      "of": 50,
+      "heuristic": 47,
+      "censored": 0
+    },
+    "10": {
+      "found": 50,
+      "of": 50,
+      "heuristic": 49,
+      "censored": 0
+    }
+  },
+  "bip_edge_delta": 14,
+  "degeneracy_d": 4,
+  "large_islands_under_1s": true,
+  "totals": {
+    "instances": 4459,
+    "mismatches": 0,
+    "censored": 0,
+    "delta": 0.0
+  },
+  "predictions": {
+    "P1_exactness": true,
+    "P2_islands_under_1s": true,
+    "P3_random_chi_band": false,
+    "P4_planted_c4_at_least_90pct": true,
+    "P5_control_and_knowns": true
+  }
+}

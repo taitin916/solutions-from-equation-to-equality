@@ -1,0 +1,15 @@
+cell,checked,mismatches,censored,delta,censored_fraction,detail
+router_single_source,240,0,0,0.0,0.0,"routes={'bfs': 40, 'zero_one_bfs': 40, 'dial': 43, 'dijkstra': 42, 'dag_dp': 42, 'bellman_ford': 33}"
+certificate,200,0,0,0.0,0.0,corrupted_label_caught=200/200
+negative_cycle,200,0,0,0.0,0.0,
+count_and_lexicographic,220,0,0,0.0,0.0,zero_cycle_count_inf=True
+k_shortest_yen,220,0,0,0.0,0.0,
+replacement_and_slack,220,0,0,0.0,0.0,
+disjoint_pair_suurballe,220,0,0,0.0,0.0,
+widest_and_minimax,220,0,0,0.0,0.0,
+multi_source,220,0,0,0.0,0.0,
+all_pairs,210,0,0,0.0,0.0,"chosen={'repeated_bfs': 70, 'floyd_warshall': 123, 'johnson': 17}"
+pareto_bicriteria,220,0,0,0.0,0.0,
+constrained_shortest,220,0,0,0.0,0.0,
+longest_dag_and_simple,220,0,0,0.0,0.0,
+astar_and_bidirectional,220,0,0,0.0,0.0,

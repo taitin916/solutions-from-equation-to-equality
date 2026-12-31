@@ -1,0 +1,130 @@
+{
+  "cells": {
+    "cell02-unweighted-min": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell03-decision": {
+      "cases": 1760,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell04-exact-cover": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell05-hitting-set": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell06-max-coverage": {
+      "cases": 1320,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell07-partial-cover": {
+      "cases": 440,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell08-multicover": {
+      "cases": 440,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell10-greedy-certificate": {
+      "cases": 880,
+      "delta": 0.0,
+      "mismatches": 0,
+      "worst_greedy_ratio": 1.5833
+    },
+    "cell11-interval-dp": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0,
+      "routes": {
+        "interval-dp": 220
+      }
+    },
+    "cell12-laminar-dp": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0,
+      "routes": {
+        "interval-dp": 34,
+        "laminar-dp": 186
+      }
+    },
+    "cell13-set-size-le2": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell14-frequency-le2": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell14b-frequency-1": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell15-subset-dp-and-engine-agree": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell16-reductions": {
+      "cases": 221,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell17-parameterized-decision": {
+      "cases": 1320,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "cell18-general-engine-n40": {
+      "cases": 20,
+      "delta": 0.0,
+      "max_certificate_gap": 1.4,
+      "median_certificate_gap": 1.1623,
+      "mismatches": 0
+    },
+    "cell18-scale-islands": {
+      "cases": 3,
+      "delta": 0.0,
+      "greedy_ratio_bound": 1.5583,
+      "mismatches": 0
+    },
+    "control-corruption": {
+      "base": 8,
+      "cases": 3,
+      "delta": 0.0,
+      "emptied_set": 9,
+      "mismatches": 0,
+      "raised_cost": 9
+    },
+    "fresh-counting": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    },
+    "fresh-weighted-min": {
+      "cases": 220,
+      "delta": 0.0,
+      "mismatches": 0
+    }
+  },
+  "summary": {
+    "cells": 21,
+    "censored_fraction": 0.0,
+    "delta": 0.0,
+    "total_cases": 8827,
+    "total_mismatches": 0
+  }
+}

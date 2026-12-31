@@ -1,0 +1,13 @@
+cell,cases,mismatches,delta,censored_fraction,note
+1_circulation_lower_bounds_demands,200,0,0.0,0.0,
+2_gomory_hu_all_pairs,250,0,0.0,0.0,21 pairs per case
+3a_edge_disjoint_paths,250,0,0.0,0.0,
+3b_vertex_disjoint_paths,250,0,0.0,0.0,
+4_bipartite_matching_koenig,300,0,0.0,0.0,
+5_multi_source_sink_vertex_caps,200,0,0.0,0.0,
+6_sensitivity_saturated_edges,250,0,0.0,0.0,479 saturated edges classified
+7_router_doors_and_hard_shore,19,0,0.0,0.0,
+8_max_flow_min_cut,300,0,0.0,0.0,
+9_min_cost_flow,200,0,0.0,0.0,
+10_large_networks,3,0,0.0,0.0,timings in results.json
+control,3,0,0.0,0.0,base=8 corrupted=4 over_capacity_rejected=True planted=2

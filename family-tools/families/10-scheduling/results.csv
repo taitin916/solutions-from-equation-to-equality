@@ -1,0 +1,41 @@
+cell,instances,mismatches,note
+cell1-1||sumC,220,0,
+cell2-1||sum wC,220,0,
+cell3-1||Lmax,220,0,
+cell4-1||sumU,220,0,
+cell5-1|prec|Lmax,220,0,
+"cell6-1|rj,prmp|sumC",220,0,
+"cell7-1|rj,prmp|Lmax",220,0,
+cell8-1||sum wU,220,0,
+cell9-1||sum wT,220,0,
+cell10-1|rj|sumC,220,0,
+cell11-1|rj|Lmax,220,0,
+cell12-1|prec|sumC,220,0,
+anchor-permutation-brute,440,0,
+cell13-P||sumC,220,0,
+cell14-P|prmp|Cmax,220,0,
+cell15-P||Cmax,220,0,
+"cell16-P|tree,pj=1|Cmax",220,0,
+cell17-R||sumC,220,0,
+cell18-F2||Cmax,220,0,
+cell19-Fm|prmu|Cmax,220,0,
+cell20a-O|prmp|Cmax,220,0,
+cell20b-O2||Cmax,220,0,
+cell21-J||Cmax,220,0,
+cell22a-weighted-intervals,220,0,
+cell22b-interval-partition,220,0,
+cell23-classification,32,0,open_cells=3
+cell24a-archive-recognition,220,0,
+cell24b-count-optimal-SPT,220,0,
+cell24c-count-linear-extensions,220,0,
+cell25a-online-adversarial,8,0,ratio=2-1/m attained
+cell25b-LPT-bound,220,0,worst_ratio=1.1552
+sweep-P||Cmax-n20,200,0,closed=200/200 exact=135 median_dc=0.000000 max_dc=0.010000
+sweep-P||Cmax-n60,200,0,closed=200/200 exact=109 median_dc=0.000000 max_dc=0.007899
+sweep-P||Cmax-n200,200,0,closed=200/200 exact=184 median_dc=0.000000 max_dc=0.000541
+sweep-1|rj|sumC-n20,200,0,closed=105/200 exact=1 censored=95 median_dc=0.009812 max_dc=0.027905
+sweep-1|rj|sumC-n100,200,0,closed=200/200 exact=0 censored=0 median_dc=0.002658 max_dc=0.005121
+engine-P||Cmax n=30 m=5,20,0,exact=20/20 censored=0 nodes=2921984
+engine-Fm|prmu|Cmax n=10 m=5,20,0,exact=20/20 censored=0 nodes=83926
+engine-J3 n=6,20,0,exact=20/20 censored=0 nodes=393572
+control,2,0,objective 5 -> 64 after corrupting p

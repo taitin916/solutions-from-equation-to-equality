@@ -1,0 +1,166 @@
+{
+  "cells": {
+    "01-certificate": {
+      "checked": 200,
+      "mismatches": 0,
+      "censored": 0,
+      "corrupted_nonclosest_caught": "200/200",
+      "corrupted_inflated_caught": "200/200"
+    },
+    "02-degenerate-ties": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "03-grouped-bichromatic": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "04-weighted": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "05-k-closest": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "06-threshold-pairs": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "07-all-nearest": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "08a-diameter-2d-hull": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "08b-diameter-d-dim": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "09-dynamic-insert-delete": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "10-toroidal": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "11-spherical": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "12-hamming": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "13-lp-metrics": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "14-d-dimensional": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "15-1d": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "16-2d-dc-and-grid": {
+      "checked": 220,
+      "mismatches": 0,
+      "censored": 0
+    },
+    "17-large-200k": {
+      "checked": 1,
+      "mismatches": 0,
+      "censored": 0,
+      "dc_s": 17.016,
+      "audit_checks": 1
+    },
+    "18-router": {
+      "checked": 240,
+      "mismatches": 0,
+      "censored": 0,
+      "doors": {
+        "duplicates": 30,
+        "1d-adjacent": 30,
+        "brute": 30,
+        "2d-divide-conquer": 30,
+        "dual-kd-tree": 60,
+        "grouped-dual-kd": 30,
+        "weighted-dual-kd": 30
+      }
+    }
+  },
+  "perf": {
+    "P3_dc_evals_per_n_median": 1.3034750000000002,
+    "dc_evals_per_n_lattice": 0.7712,
+    "dc_evals_per_n_clustered": 1.2874,
+    "P4_crossover": {
+      "250": {
+        "brute_s": 0.1127765540004475,
+        "dc_s": 0.0012344920005489257
+      },
+      "500": {
+        "brute_s": 0.3357138979999945,
+        "dc_s": 0.010546999999860418
+      },
+      "1000": {
+        "brute_s": 1.175227673000336,
+        "dc_s": 0.0056874209994930425
+      },
+      "2000": {
+        "brute_s": 6.300472390000323,
+        "dc_s": 0.01898505799999839
+      }
+    },
+    "P5_dual_eval_fraction": {
+      "2": 0.0037218609304652327,
+      "4": 0.00952976488244122,
+      "8": 0.15425862931465734,
+      "16": 0.9850845422711356
+    },
+    "P6_grid_checks_per_insertion_median": 0.0049,
+    "P7_hull_size_median": 23,
+    "P7_candidates_per_hull_median": 2.0,
+    "P8_large": {
+      "n": 200000,
+      "dc_s": 17.01568815199971,
+      "evals": 285769,
+      "distance": 3.1236774139602283e-06,
+      "certificate_ok": true,
+      "audit_s": 4.702261895999982,
+      "audit_checks": 1
+    }
+  },
+  "predictions": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true,
+    "P7": true,
+    "P8": true
+  },
+  "total_checked": 3961,
+  "total_mismatches": 0,
+  "censored_fraction": 0.0
+}

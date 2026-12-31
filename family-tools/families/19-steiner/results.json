@@ -1,0 +1,191 @@
+{
+  "cells": {
+    "01-router": {
+      "checked": 242,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "doors": {
+        "trivial": 40,
+        "shortest-path": 55,
+        "mst": 47,
+        "tree-union-of-paths": 32,
+        "out-of-scope-negative-weights": 40,
+        "exact-dreyfus-wagner": 26,
+        "approximation-best-of-three": 1
+      }
+    },
+    "02-certificate": {
+      "checked": 200,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "corrupted_caught": 200,
+      "lb_le_opt_le_ub": 200
+    },
+    "03-counting-lex": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "04-k-best": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "05-replacement-sensitivity": {
+      "checked": 200,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "06-prize-collecting": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "07-node-weighted": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "08-directed": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "infeasible_agree": 0
+    },
+    "09-forest": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "10-group": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "11-quota": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "infeasible_agree": 56
+    },
+    "12a-bounded-degree": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "infeasible_agree": 19
+    },
+    "12b-survivable": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "infeasible_agree": 0
+    },
+    "13-euclidean-triple": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "13b-euclidean-general": {
+      "checked": 60,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "14-rectilinear": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "15-polynomial-doors": {
+      "checked": 240,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "doors": {
+        "shortest-path": 80,
+        "mst": 80,
+        "tree-union-of-paths": 80
+      }
+    },
+    "16a-main-exact": {
+      "checked": 220,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0
+    },
+    "16b-approx-gap": {
+      "checked": 40,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "median_delta_cert": 0.3637,
+      "max_delta_cert": 0.409,
+      "median_dual_gap": 0.3594,
+      "median_cost_ratio": 1.0019,
+      "max_cost_ratio": 1.0425
+    },
+    "16c-exact-scaling": {
+      "checked": 5,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "median_seconds": 7.39,
+      "times": [
+        6.076,
+        7.39,
+        6.094,
+        10.019,
+        9.269
+      ]
+    },
+    "13c-euclidean-k30": {
+      "checked": 20,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "median_improvement": 0.0152,
+      "median_delta_cert": 0.1206,
+      "max_delta_cert": 0.134
+    },
+    "17-large-sparse": {
+      "checked": 1,
+      "mismatches": 0,
+      "delta": 0.0,
+      "censored_fraction": 0.0,
+      "seconds": 27.081,
+      "cost": 12394,
+      "lb": 7078.28,
+      "delta_cert": 0.4289,
+      "method": "approximation:metric-closure-mst",
+      "audit": "ok"
+    }
+  },
+  "predictions": {
+    "P1_exactness": true,
+    "P2_controls_and_bounds": true,
+    "P3_median_delta_cert_le_0.25": false,
+    "P4_median_dual_gap_le_0.15": false,
+    "P5_euclidean_improvement_ge_3pct_and_delta_le_0.10": false,
+    "P6_exact_scaling_le_5s": false,
+    "P7_large_le_30s": true,
+    "P8_fermat_and_hanan": true
+  },
+  "total_checked": 3868,
+  "total_mismatches": 0,
+  "wall_seconds": 433.47
+}

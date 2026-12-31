@@ -1,0 +1,305 @@
+{
+  "delta": 0.0,
+  "engines": {
+    "Fm|prmu|Cmax n=10 m=5": {
+      "censored": 0,
+      "exact": 20,
+      "nodes": 83926
+    },
+    "J3 n=6": {
+      "censored": 0,
+      "exact": 20,
+      "nodes": 393572
+    },
+    "P||Cmax n=30 m=5": {
+      "censored": 0,
+      "exact": 20,
+      "nodes": 2921984
+    }
+  },
+  "predictions": {
+    "P1_all_exact_cells_match": true,
+    "P3_P_certificate": false,
+    "P4_release_certificate": true,
+    "P5_control": true,
+    "P6_exact_engines": true
+  },
+  "rows": [
+    {
+      "cell": "cell1-1||sumC",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell2-1||sum wC",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell3-1||Lmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell4-1||sumU",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell5-1|prec|Lmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell6-1|rj,prmp|sumC",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell7-1|rj,prmp|Lmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell8-1||sum wU",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell9-1||sum wT",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell10-1|rj|sumC",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell11-1|rj|Lmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell12-1|prec|sumC",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "anchor-permutation-brute",
+      "instances": 440,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell13-P||sumC",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell14-P|prmp|Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell15-P||Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell16-P|tree,pj=1|Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell17-R||sumC",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell18-F2||Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell19-Fm|prmu|Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell20a-O|prmp|Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell20b-O2||Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell21-J||Cmax",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell22a-weighted-intervals",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell22b-interval-partition",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell23-classification",
+      "instances": 32,
+      "mismatches": 0,
+      "note": "open_cells=3"
+    },
+    {
+      "cell": "cell24a-archive-recognition",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell24b-count-optimal-SPT",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell24c-count-linear-extensions",
+      "instances": 220,
+      "mismatches": 0,
+      "note": ""
+    },
+    {
+      "cell": "cell25a-online-adversarial",
+      "instances": 8,
+      "mismatches": 0,
+      "note": "ratio=2-1/m attained"
+    },
+    {
+      "cell": "cell25b-LPT-bound",
+      "instances": 220,
+      "mismatches": 0,
+      "note": "worst_ratio=1.1552"
+    },
+    {
+      "cell": "sweep-P||Cmax-n20",
+      "instances": 200,
+      "mismatches": 0,
+      "note": "closed=200/200 exact=135 median_dc=0.000000 max_dc=0.010000"
+    },
+    {
+      "cell": "sweep-P||Cmax-n60",
+      "instances": 200,
+      "mismatches": 0,
+      "note": "closed=200/200 exact=109 median_dc=0.000000 max_dc=0.007899"
+    },
+    {
+      "cell": "sweep-P||Cmax-n200",
+      "instances": 200,
+      "mismatches": 0,
+      "note": "closed=200/200 exact=184 median_dc=0.000000 max_dc=0.000541"
+    },
+    {
+      "cell": "sweep-1|rj|sumC-n20",
+      "instances": 200,
+      "mismatches": 0,
+      "note": "closed=105/200 exact=1 censored=95 median_dc=0.009812 max_dc=0.027905"
+    },
+    {
+      "cell": "sweep-1|rj|sumC-n100",
+      "instances": 200,
+      "mismatches": 0,
+      "note": "closed=200/200 exact=0 censored=0 median_dc=0.002658 max_dc=0.005121"
+    },
+    {
+      "cell": "engine-P||Cmax n=30 m=5",
+      "instances": 20,
+      "mismatches": 0,
+      "note": "exact=20/20 censored=0 nodes=2921984"
+    },
+    {
+      "cell": "engine-Fm|prmu|Cmax n=10 m=5",
+      "instances": 20,
+      "mismatches": 0,
+      "note": "exact=20/20 censored=0 nodes=83926"
+    },
+    {
+      "cell": "engine-J3 n=6",
+      "instances": 20,
+      "mismatches": 0,
+      "note": "exact=20/20 censored=0 nodes=393572"
+    },
+    {
+      "cell": "control",
+      "instances": 2,
+      "mismatches": 0,
+      "note": "objective 5 -> 64 after corrupting p"
+    }
+  ],
+  "sweep": {
+    "1|rj|sumC n=100": {
+      "censored_exact": 0,
+      "closed": 200,
+      "exact": 0,
+      "max_delta_cert": 0.005121,
+      "median_delta_cert": 0.002658
+    },
+    "1|rj|sumC n=20": {
+      "censored_exact": 95,
+      "closed": 105,
+      "exact": 1,
+      "max_delta_cert": 0.027905,
+      "median_delta_cert": 0.009812
+    },
+    "P||Cmax n=20": {
+      "closed": 200,
+      "exact": 135,
+      "max_delta_cert": 0.01,
+      "median_delta_cert": 0.0
+    },
+    "P||Cmax n=200": {
+      "closed": 200,
+      "exact": 184,
+      "max_delta_cert": 0.000541,
+      "median_delta_cert": 0.0
+    },
+    "P||Cmax n=60": {
+      "closed": 200,
+      "exact": 109,
+      "max_delta_cert": 0.007899,
+      "median_delta_cert": 0.0
+    }
+  },
+  "total_cases": 7702,
+  "total_mismatches": 0
+}
