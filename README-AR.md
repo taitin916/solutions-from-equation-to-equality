@@ -2,7 +2,7 @@
 
 **Ali Sheikh — co-authored Humanity**
 
-تسعة حلول، كل واحد بنطاقه المعلن بالضبط، والجسر الذي يحمله إلى بنية
+عشرة حلول، كل واحد بنطاقه المعلن بالضبط، والجسر الذي يحمله إلى بنية
 عندها أدوات، ورقم يقدر غريب يتحقق منه. وُصل إليها بأداة واحدة، معادلة
 القصور:
 
@@ -24,6 +24,7 @@
 | 07 | [باب SAT المزروع ووسيطه](solutions/07-sat-door/SOLUTION-AR.md) | [الفحص](solutions/07-sat-door/verification/) |
 | 08 | [الأساس الشكلي في Lean 4](solutions/08-formal-foundations/SOLUTION-AR.md) | [الفحص](solutions/08-formal-foundations/verification/) |
 | 09 | [المفتاح المرفوض يتذكّر صانعه](solutions/09-rejected-key-archive/SOLUTION-AR.md) | [الفحص](solutions/09-rejected-key-archive/verification/) |
+| 10 | [كولاتز: باب النزول](solutions/10-collatz-descent-door/SOLUTION-AR.md) | [الفحص](solutions/10-collatz-descent-door/verification/) |
 
 كل رقم هنا يعاد تشغيله؛ [`VERIFICATION.md`](VERIFICATION.md) يعدد فحص كل حل.
 كل حل قائم داخل نطاقه المعلن، والنطاق جزء من الحل. تحفظ واحد، مرة
