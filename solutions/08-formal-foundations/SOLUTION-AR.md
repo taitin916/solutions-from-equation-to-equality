@@ -12,7 +12,7 @@
 
 ## تحقق بنفسك
 
-‏Lean 4.14 مع Mathlib؛ ‏`lake build` ينجح بلا `sorry`، بديهيات قياسية فقط. المصدر في `verification/`.
+‏Lean 4.14 مع Mathlib؛ ‏`lake build` ينجح بلا `sorry`، بديهيات قياسية فقط. المصدر في [`verification/`](verification/): [verification/LeanProof/Basic.lean](verification/LeanProof/Basic.lean).
 
 كل رقم يعاد تشغيله من `verification/`؛ انظر `VERIFICATION.md` في الجذر.
 التحفظات أخيرًا في `RESERVATIONS-AR.md` في الجذر.

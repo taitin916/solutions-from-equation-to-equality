@@ -12,7 +12,7 @@ The finite skeleton of the door is proved: centre, conditional variance and the 
 
 ## Check it
 
-Lean 4.14 with Mathlib; `lake build` succeeds with no `sorry`, standard axioms only. Source in `verification/`.
+Lean 4.14 with Mathlib; `lake build` succeeds with no `sorry`, standard axioms only. Source in [`verification/`](verification/): [verification/LeanProof/Basic.lean](verification/LeanProof/Basic.lean).
 
 Every number reruns from `verification/`; see `VERIFICATION.md` at the root.
 Reservations stand last, in `RESERVATIONS-EN.md` at the root.
