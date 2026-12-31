@@ -1,4 +1,4 @@
-# Release notes — Collatz: The Descent Door, version 9.2
+# Release notes — Collatz: The Descent Door, version 11.0
 
 Author: Ali Sheikh — co-authored Humanity. 31 December 2026.
 

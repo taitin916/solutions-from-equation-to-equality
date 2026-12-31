@@ -294,5 +294,44 @@
       },
       "principle": "Motion from the state; verdict from the archive."
     }
+  },
+  "rivers": {
+    "odd_starts_le": 1000000000,
+    "long_starts_ge_100_odd_steps": 17982,
+    "distinct_rivers_at_step_100": 14971,
+    "singleton_rivers": 12016,
+    "largest_basin": 4,
+    "top10_share": 0.0019463908352797242,
+    "ge_150_starts": 723,
+    "distinct_rivers_at_step_150": 609,
+    "components": {
+      "components": 6078,
+      "largest": 28,
+      "singleton_components": 2600,
+      "starts_in_components_ge_10": 3516
+    },
+    "deep": {
+      "odd_starts_le": 10000000000,
+      "starts_ge_200_odd_steps": 347,
+      "distinct_rivers_depth_25_to_200": 284,
+      "largest_basin": 2,
+      "singletons": 221,
+      "merges_after_depth_25": 0
+    }
+  },
+  "archive_attack": {
+    "archive_B": 2000000000000,
+    "entry_sample_2_3T": {
+      "mean_raw_steps": 11.31,
+      "p99": 78,
+      "max": 391,
+      "samples": 200000
+    },
+    "entry_sample_10_100T": {
+      "mean_raw_steps": 42.44,
+      "p99": 163,
+      "max": 484,
+      "samples": 200000
+    }
   }
 }

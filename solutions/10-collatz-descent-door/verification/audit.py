@@ -25,6 +25,8 @@ EXPECTED = [
     "verification/divergent_attack.c",
     "verification/cycle_jump.c",
     "verification/record_hunt.c",
+    "verification/rivers.c", "verification/archive_entry.py",
+    "verification/rivers_deep.c",
     "verification/results.json",
     "verification/audit.py", "MANIFEST.txt",
 ]

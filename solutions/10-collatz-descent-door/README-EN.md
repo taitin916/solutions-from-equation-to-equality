@@ -1,6 +1,6 @@
 # Collatz: The Descent Door — cycle-certificate attack package guide
 
-Version 9.2, solution mode, cases 2 and 3 continued: floor to 2×10¹², new record holder.
+Version 11.0, solution mode, rivers deepened: 6,078 components, deepest rivers fixed by depth 25, no merges after.
 
 ## What is inside
 
@@ -11,6 +11,9 @@ Version 9.2, solution mode, cases 2 and 3 continued: floor to 2×10¹², new rec
 - `verification/cycle_kill.c` — parallel descent segment (10¹⁰, 10¹¹] with 128-bit fallback; kills the cheapest candidates.
 - `verification/divergent_attack.c` — odd-steps-to-descend tail to 10⁹ and *S*₁₀₀ valuation distribution.
 - `verification/cycle_jump.c` — two-stage residue sieve for the segment (1.5×10¹¹, 8.5×10¹¹].
+- `verification/rivers_deep.c` — deepest starts (≥200 odd steps, ≤10¹⁰) and river identity by depth.
+- `verification/rivers.c` — long starts and their river identities at depth 50/100/150.
+- `verification/archive_entry.py` — sampled archive-entry steps above 2×10¹².
 - `verification/record_hunt.c` — longest avoidance of descent in a segment, via the same sieve.
 - `verification/heavy_witness.c` — version 2 heavy witness (stopping times to 100,000,000, direct cycle enumeration *m* = 13–15).
 - `verification/solution_witness.py` — exact density table, cycle enumeration *m* ≤ 12, deliberate errors.
